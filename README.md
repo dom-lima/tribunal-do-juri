@@ -5,7 +5,7 @@
 Estudo jurisprudencial do procedimento do Tribunal do Júri: primeira e segunda fases, pronúncia, quesitos, prisão decorrente da sentença, feminicídio, perspectiva de gênero e atos normativos do Conselho Nacional de Justiça. Jurisprudência do Supremo Tribunal Federal e do Superior Tribunal de Justiça de 2015 a 2026.
 
 **Autor:** Domingos José de Souza Lima Júnior
-**Data:** Realizado em 3 de novembro de 2026
+**Data:** Atualizado em 10 de dezembro de 2026
 
 ## Arquivo
 
